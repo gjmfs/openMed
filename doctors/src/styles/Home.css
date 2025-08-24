@@ -1,0 +1,12 @@
+.Home {
+  padding: 15vh 23vw;
+}
+
+.home-profile {
+  width: 15vw;
+  border-radius: 12px;
+}
+.data {
+  align-items: center;
+  align-content: center;
+}

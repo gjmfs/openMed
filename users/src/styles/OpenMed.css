@@ -1,0 +1,127 @@
+:root {
+  --orange: #ff7f50;
+  --light: #f8f9fa;
+  --purple: #340340;
+}
+
+.OpenMed {
+  margin: 24px;
+  padding: 10px;
+  width: auto;
+  background-color: #252525;
+  height: 100vh;
+  border: 1px solid white;
+  color: aliceblue;
+  border-radius: 12px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.msg {
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.ai-chat,
+.user-chat {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  max-width: 70%;
+  margin: 10px;
+  border-radius: 12px;
+  padding: 10px;
+  overflow-x: hidden;
+}
+
+.user-chat-oneline {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ai-chat {
+  align-items: flex-start; /* Align AI chat to the left */
+}
+
+.user-chat {
+  background-color: #3b3b3b;
+  margin-left: auto;
+  margin-right: 10px;
+}
+
+.ai-chat p,
+.user-chat p {
+  color: aliceblue;
+  font-size: 16px;
+  margin: 5px 0 0 0;
+  width: fit-content;
+}
+
+.ai-chat {
+  background-color: #340340;
+}
+.user-chat {
+  align-items: end;
+}
+
+.user-profile,
+.ai-chat svg {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+.ai-chat svg {
+  color: aqua;
+}
+
+.OpenMed form {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.OpenMed form #inputField {
+  flex-grow: 1;
+  padding: 8px;
+  background-color: transparent;
+  border: 1px solid var(--light);
+  color: var(--light);
+  border-radius: 4px;
+  outline: none;
+  font-size: 1rem;
+  line-height: 1.5; /* Essential for consistent line height calculation */
+  vertical-align: top;
+  resize: none; /* Disable manual resizing */
+
+  /* --- Key properties for auto-expand up to max rows --- */
+  min-height: calc(1.5em + 22px); /* Height for 1 line */
+  max-height: calc(1.5em * 5 + 22px); /* Height for 5 lines */
+  overflow-y: auto; /* Show scrollbar only when content exceeds max-height */
+}
+
+.OpenMed form button {
+  padding: 8px 12px;
+  color: white;
+  border: 1px solid var(--purple);
+  border-radius: 4px;
+  cursor: pointer;
+  margin-left: 5px;
+  outline: none;
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+@media screen and (max-width: 400px) {
+  .user-chat p,
+  .ai-chat p {
+    font-size: 12px;
+  }
+}

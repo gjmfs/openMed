@@ -1,0 +1,30 @@
+.GoogleAuth {
+  display: flex;
+  justify-content: end;
+}
+.GoogleAuth button {
+  color: #b8d0eb;
+  background-color: #2c2a4a;
+  width: 20vw;
+  font-size: 1.2rem;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #4f518c;
+}
+.GoogleAuth button:hover {
+  background-color: #f0f0f0;
+  color: #000;
+  border: 1px solid #000;
+  transition: 0.7s;
+}
+
+@media screen and (max-width: 425px) {
+  .GoogleAuth {
+    text-align: center;
+  }
+  .GoogleAuth button {
+    width: 90vw;
+
+    font-size: 1rem;
+  }
+}

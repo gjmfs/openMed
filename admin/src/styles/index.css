@@ -1,0 +1,24 @@
+:root {
+  --button-secondary: #423e37;
+  --color-1: #190030;
+  --text-color: #e0c3fc;
+  --accent-color: #ffffff;
+  --background: #252525;
+}
+
+body {
+  background-color: var(--background);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+svg,
+span,
+label {
+  color: var(--text-color);
+}

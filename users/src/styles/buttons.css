@@ -1,0 +1,26 @@
+.primary-button {
+  color: aliceblue;
+  font-size: 1.2rem;
+  text-decoration: none;
+  border: 1px solid var(--text-color);
+  background-color: var(--background);
+  padding: 10px;
+  width: fit-content;
+  border-radius: 12px;
+  transition: 0.7s;
+}
+
+/*Hover effects*/
+
+.primary-button:hover {
+  background-color: var(--text-color);
+  color: var(--button-secondary);
+}
+
+/*media query*/
+
+@media (max-width: 762px) {
+  .primary-button {
+    font-size: 0.7rem;
+  }
+}

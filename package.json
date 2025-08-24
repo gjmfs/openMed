@@ -1,0 +1,35 @@
+{
+  "name": "openmed",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "install-doctor": "cd doctors && npm i",
+    "install-user": "cd users && npm install",
+    "install-server": "cd server/functions && npm install",
+    "install-admin": "cd admin && npm install",
+    "server": "cd server/functions && npm run serve",
+    "genkit": "cd server/functions && npm run genkit",
+    "user": "cd users && npm run users",
+    "doctor": "cd doctors && npm run dev ",
+    "admin": "cd admin && npm run dev ",
+    "deploy-user": "cd users && npm run build && firebase deploy",
+    "deploy-admin": "cd admin && npm run build && firebase deploy",
+    "deploy-doctor": "cd doctors && npm run build && firebase deploy --only hosting:doctoropenmed",
+    "deploy-server": "cd server/functions && firebase deploy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gjmfs/OpenMed.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gjmfs/OpenMed/issues"
+  },
+  "homepage": "https://github.com/gjmfs/OpenMed#readme",
+  "description": "",
+  "dependencies": {
+    "genkit": "^1.4.0"
+  }
+}

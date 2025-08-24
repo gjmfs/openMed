@@ -1,0 +1,35 @@
+.Home {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  justify-content: flex-start;
+  height: 100vh;
+  color: white;
+  padding-top: 10vh;
+}
+.Home p {
+  padding: 10px 0;
+  font-size: 1.1rem;
+}
+
+.robotHeart {
+  transform: scale(1);
+}
+.flip-horizontal {
+  transform: scaleX(-1);
+}
+
+.card {
+  background-color: var(--text-color);
+  text-decoration: none;
+  transition: 0.7s;
+}
+.card svg {
+  margin: 10px;
+}
+.card:hover {
+  background-color: var(--background);
+  border: 1px solid var(--text-color);
+  border-radius: 12px;
+  color: var(--text-color);
+}
